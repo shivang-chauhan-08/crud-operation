@@ -1,0 +1,51 @@
+.full-screen{
+    background-color: #EAEFEF;
+}
+
+.full-navbar{
+    background-color: #25343F;
+}
+
+.create-filter-sort{
+    height: auto;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    gap: 1rem;
+    background-color: #BFC9D1;
+}
+
+.create-btn{
+    background-color: #FF9B51;
+}
+
+.create-btn:hover{
+    background-color: #FF9B51;
+}
+
+
+
+@media (max-width: 570px) {
+    .create-btn{
+        padding: 10px !important;
+    }
+
+    .filter p, .sort p{
+        font-size: 1rem !important;
+    }
+
+    .filter input{
+        font-size: small !important;
+    }
+
+    .sort select{
+        font-size: small !important;
+    }
+
+    .create-filter-sort{
+        flex-wrap: wrap;
+    }
+
+    .product-list{
+        margin: 1rem !important;
+    }
+}
