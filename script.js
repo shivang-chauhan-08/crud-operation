@@ -25,6 +25,11 @@ saveBtn.addEventListener("click", () => {
             return;
         }
 
+        if(productPrice <= 0){
+            alert("Price Cannot be Zero or Negative");
+            return;
+        }
+
         const newProduct = {
             productId: Number(productId),
             productName,
